@@ -5,6 +5,27 @@
 
 const NEWS = [
   {
+    date: "Dec. 2026",
+    type: "paper",
+    text: `A paper was conditionally accepted to <strong>IEEE VR 2027</strong>.`,
+  },
+  {
+    date: "Dec. 2026",
+    type: "paper",
+    text: `Three papers were accepted to <strong>ACM CHI 2027</strong>. Congratulations to everyone involved! See you in Pittsburgh!`,
+  },
+  {
+    date: "Nov. 2026",
+    type: "event",
+    text: `Chaeyong gave an invited talk at the <strong>KAIST Graduate School of Metaverse</strong>.`,
+  },
+  {
+    date: "Oct. 2026",
+    type: "award",
+    text: `Our team received the <strong>Best Demo Award</strong> at <strong>AI Tech Day 2026</strong>.
+           Congratulations to Jaehyeong and Hyeseong!`,
+  },
+  {
     date: "Oct. 2026",
     type: "award",
     text: `Our paper received the <strong>Best Paper Award</strong> at <strong>IEEE ISMAR 2026</strong> (roughly 1%).
